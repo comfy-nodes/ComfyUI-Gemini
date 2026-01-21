@@ -26,6 +26,10 @@ class GeminiNode:
                         "gemini-2.0-flash-001",
                         "gemini-2.5-flash",
                         "gemini-2.5-pro",
+                        "gemini-flash-latest",
+                        "gemini-flash-lite-latest",
+                        "gemini-3-flash-preview",
+                        "gemini-3-pro-preview",
                     ],
                     {"default": "gemini-2.5-flash"}
                 ),
